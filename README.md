@@ -35,12 +35,12 @@ The system then *matches learners with the right mentor*.
 ---
 
 ## 🚀 Live Demo
-🔗 (https://adhammorganege-lgtm.github.io/Innovegypt_Final/)
+🔗 (https://adhammorganege-lgtm.github.io/Innovegypt-Final-Project/)
 
 ---
 
 ## 📂 Repository
-🔗 (https://github.com/adhammorganege-lgtm/Innovegypt_Final)
+🔗 (https://github.com/adhammorganege-lgtm/Innovegypt-Final-Project)
 
 ---
 
