@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobby Discovery & Level Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    .test-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .section-title {
+      margin-top: 20px;
+      margin-bottom: 10px;
+      font-weight: bold;
+      font-size: 18px;
+      color: #333;
+    }
+    .question {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .message {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="test-box">
+    <h2>Hobby Discovery & Level Test</h2>
+    <form id="hobbyTestForm">
+
+      <!-- Exploratory Questions -->
+      <div class="section-title">Exploratory Questions (Find Your Hobby)</div>
+
+      <div class="question">
+        <label for="indoor-outdoor">Do you prefer indoor or outdoor activities?</label>
+        <select id="indoor-outdoor" required>
+          <option value="">Select</option>
+          <option value="indoor">Indoor</option>
+          <option value="outdoor">Outdoor</option>
+          <option value="both">Both</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="creativity">Do you enjoy creative/artistic work?</label>
+        <select id="creativity" required>
+          <option value="">Select</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+          <option value="sometimes">Sometimes</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="skills">Which type of skills would you like to develop more?</label>
+        <select id="skills" required>
+          <option value="">Select</option>
+          <option value="artistic">Artistic</option>
+          <option value="writing">Writing</option>
+          <option value="performance">Performance</option>
+          <option value="crafting">Crafting</option>
+        </select>
+      </div>
+
+      <!-- Level Test Questions -->
+      <div class="section-title">Level Test Questions (Assess Your Level)</div>
+
+      <div class="question">
+        <label for="experience">How much experience do you have in similar hobbies?</label>
+        <select id="experience" required>
+          <option value="">Select</option>
+          <option value="none">No experience</option>
+          <option value="basic">Basic practice</option>
+          <option value="moderate">Moderate practice</option>
+          <option value="advanced">Advanced practice</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="knowledge">How much theoretical knowledge do you have about hobbies in general?</label>
+        <select id="knowledge" required>
+          <option value="">Select</option>
+          <option value="none">None</option>
+          <option value="basic">Basic</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="goal">What is your main goal in learning a new hobby?</label>
+        <textarea id="goal" rows="3" placeholder="Write your answer..." required></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+    <div class="message" id="message"></div>
+  </div>
+
+  <script>
+    document.getElementById("hobbyTestForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("message").innerText = "✅ Your answers have been submitted! A suitable hobby and level will be recommended.";
+    });
+  </script>
+
+</body>
+</html>

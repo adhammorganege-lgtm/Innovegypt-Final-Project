@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor Registration - Hobbies Platform</title>
+  <link href="Project_Files/Used_Librarys/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="Project_Files/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Mentor Register Section -->
+  <section id="mentor-register" class="section py-5">
+    <div class="container" data-aos="fade-up">
+
+      <h2 class="text-center mb-4">Register as Mentor</h2>
+      <p class="text-center mb-5">Fill out your details to become a mentor and start teaching your hobby.</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+
+          <form id="mentorForm" class="p-4 shadow rounded bg-light">
+
+            <!-- Name -->
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Hobby -->
+            <div class="mb-3">
+              <label for="hobby" class="form-label">Hobby</label>
+              <select class="form-select" id="hobby" name="hobby" required>
+                <option value="">Select your hobby</option>
+                <option value="voice-dubbing">Voice Dubbing</option>
+                <option value="poetry">Poetry</option>
+                <option value="copywriting">Copywriting</option>
+                <option value="sculpting">Sculpting</option>
+                <option value="handicrafts">Handicrafts</option>
+              </select>
+            </div>
+
+            <!-- Experience -->
+            <div class="mb-3">
+              <label for="Experience" class="form-label">Experience</label>
+              <select class="form-select" id="Experience" name="Experience" required>
+                <option value="">Select your level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+
+            <!-- Short Bio -->
+            <div class="mb-3">
+              <label for="bio" class="form-label">Short Bio</label>
+              <textarea class="form-control" id="bio" name="bio" rows="3" placeholder="Write a short bio about your experience"></textarea>
+            </div>
+
+            <!-- Submit -->
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary">Submit Registration</button>
+            </div>
+
+          </form>
+
+          <!-- Success Message -->
+          <div id="successMessage" class="alert alert-success mt-4 d-none text-center">
+            ✅ Submit Done! Thank you for registering.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById("mentorForm").addEventListener("submit", function(event){
+      event.preventDefault(); 
+      document.getElementById("successMessage").classList.remove("d-none");
+      document.getElementById("mentorForm").reset(); 
+    });
+  </script>
+
+</body>
+</html>

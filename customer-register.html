@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register as Customer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .register-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      width: 340px;
+    }
+
+    .register-box h2 {
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .register-box input,
+    .register-box select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .register-box button {
+      width: 100%;
+      padding: 10px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .register-box button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="register-box">
+    <h2>Register as Customer</h2>
+    <form id="customerForm"> <input type="text" placeholder="Full Name" required> <input type="email"
+        placeholder="Email" required> <select id="hobbyChoice" required>
+        <option value="" disabled selected>Do you already have a hobby?</option>
+        <option value="yes">Yes, I already have a hobby</option>
+        <option value="no">No, I want to take a hobby test</option>
+      </select> <button type="submit">Register</button> </form>
+  </div>
+  <script> document.getElementById("customerForm").addEventListener("submit", function (e) { e.preventDefault(); const choice = document.getElementById("hobbyChoice").value; if (choice === "yes") { window.location.href = "level-test.html"; } else if (choice === "no") { window.location.href = "hobby-test.html"; } }); </script>
+</body>
+
+</html>
